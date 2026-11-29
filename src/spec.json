@@ -1,0 +1,245 @@
+{
+  "title": "Prenotazione delle sale riunioni",
+  "description": "Calendario settimanale per consultare le disponibilità e gestire le prenotazioni delle sale comunali.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Prenotazioni e disponibilità delle sale per la settimana in corso.",
+      "metrics": [
+        {
+          "label": "Prenotazioni",
+          "value": "18"
+        },
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "14/04/2025",
+          "09:00",
+          "Sala Lumo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "14/04/2025",
+          "11:00",
+          "Sala Vela",
+          "Ufficio Arco",
+          "Confermata"
+        ],
+        [
+          "14/04/2025",
+          "14:00",
+          "Sala Lumo",
+          "Ufficio Riva",
+          "In attesa"
+        ],
+        [
+          "15/04/2025",
+          "09:30",
+          "Sala Quadro",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "15/04/2025",
+          "13:00",
+          "Sala Vela",
+          "Ufficio Sera",
+          "Confermata"
+        ],
+        [
+          "16/04/2025",
+          "10:00",
+          "Sala Lumo",
+          "Ufficio Arco",
+          "Annullata"
+        ],
+        [
+          "16/04/2025",
+          "15:00",
+          "Sala Quadro",
+          "Ufficio Riva",
+          "Confermata"
+        ],
+        [
+          "17/04/2025",
+          "09:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sale-riunioni",
+      "title": "Sale riunioni",
+      "description": "Capienza e dotazioni degli spazi prenotabili.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "4"
+        },
+        {
+          "label": "Posti complessivi",
+          "value": "52"
+        },
+        {
+          "label": "Sale accessibili",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "12",
+          "Schermo, lavagna",
+          "Disponibile"
+        ],
+        [
+          "Sala Vela",
+          "16",
+          "Schermo, videoconferenza",
+          "Disponibile"
+        ],
+        [
+          "Sala Quadro",
+          "10",
+          "Lavagna, tavolo modulare",
+          "Disponibile"
+        ],
+        [
+          "Sala Arco",
+          "14",
+          "Schermo, accesso facilitato",
+          "Disponibile"
+        ],
+        [
+          "Sala Lumo",
+          "12",
+          "Schermo, lavagna",
+          "Disponibile"
+        ],
+        [
+          "Sala Vela",
+          "16",
+          "Schermo, videoconferenza",
+          "Disponibile"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Stato"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Elenco delle richieste recenti da verificare o confermare.",
+      "metrics": [
+        {
+          "label": "Da verificare",
+          "value": "2"
+        },
+        {
+          "label": "Confermate oggi",
+          "value": "3"
+        },
+        {
+          "label": "Annullate",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "14/04/2025",
+          "14:00",
+          "Sala Lumo",
+          "Ufficio Riva",
+          "In attesa"
+        ],
+        [
+          "17/04/2025",
+          "09:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "In attesa"
+        ],
+        [
+          "15/04/2025",
+          "09:30",
+          "Sala Quadro",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "15/04/2025",
+          "13:00",
+          "Sala Vela",
+          "Ufficio Sera",
+          "Confermata"
+        ],
+        [
+          "16/04/2025",
+          "10:00",
+          "Sala Lumo",
+          "Ufficio Arco",
+          "Annullata"
+        ],
+        [
+          "17/04/2025",
+          "11:00",
+          "Sala Arco",
+          "Ufficio Riva",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
